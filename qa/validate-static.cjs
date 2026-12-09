@@ -22,7 +22,7 @@ function sameList(actual, expected, label) {
   check(JSON.stringify(left) === JSON.stringify(right), `${label}: ${JSON.stringify(left)}; beklenen ${JSON.stringify(right)}.`);
 }
 
-const expectedRoot = ['.github', '.gitignore', 'README.md', 'assets', 'build.cjs', 'index.html', 'qa', 'sorular'];
+const expectedRoot = ['.github', '.gitignore', 'AGENTS.md', 'README.md', 'assets', 'build.cjs', 'index.html', 'qa', 'sorular'];
 const expectedAssets = [
   'app.js',
   'bank.js',
